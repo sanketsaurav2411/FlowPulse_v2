@@ -21,7 +21,7 @@
 
 ## Capstone Report
 
-Full technical report: [PDF](report/FINAL_HPC_Capstone_Report_FlowPulse.pdf) · [DOCX](report/FINAL_HPC_Capstone_Report_FlowPulse.docx) · [Markdown](report/FINAL_HPC_Capstone_Report_FlowPulse.md)
+Full technical report: [PDF](report/FINAL_HPC_Capstone_Report_FlowPulse.pdf)
 
 ---
 
