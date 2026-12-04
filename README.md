@@ -75,7 +75,7 @@ FlowPulse_v2/
 
 ---
 
-## Companion Demonstration Dashboard (Optional Add-On)
+## Demonstration Dashboard
 
 An optional interactive web dashboard built for visual exploration of these benchmark results is maintained separately at [`sanketsaurav2411/FlowPulse_dashboard_v2`](https://github.com/sanketsaurav2411/FlowPulse_dashboard_v2).
 
