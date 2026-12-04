@@ -75,6 +75,14 @@ FlowPulse_v2/
 
 ---
 
+## Companion Demonstration Dashboard (Optional Add-On)
+
+An optional interactive web dashboard built for visual exploration of these benchmark results is maintained separately at [`sanketsaurav2411/FlowPulse_dashboard_v2`](https://github.com/sanketsaurav2411/FlowPulse_dashboard_v2).
+
+[![FlowPulse Companion Dashboard](https://raw.githubusercontent.com/sanketsaurav2411/FlowPulse_dashboard_v2/main/screenshots/BigFlow-NIDS_01_Project_Brief.png)](https://github.com/sanketsaurav2411/FlowPulse_dashboard_v2)
+
+---
+
 ## Citation & License
 
 - **Dataset:** Uddin, Mohammed Borhan; Arefin, Mohammad Shamsul (2026). *BigFlow-NIDS*. Mendeley Data, Version 2. DOI: `10.17632/nv729tbdgz.2` (CC BY 4.0).
