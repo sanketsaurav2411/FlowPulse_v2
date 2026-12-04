@@ -2,9 +2,6 @@
 
 **Performance Engineering of Large-Scale Network Traffic Analytics Using Vectorisation, Parallel Processing & I/O Optimisation**
 
-*IIT Bombay (CMInDS) · EPGD AI & ML · High Performance Computing Capstone (Track #5)*  
-**Author:** Sanket Saurav · **Instructor:** Prof. Shiva Gopalakrishnan
-
 `FlowPulse` profiles, optimises, and verifies end-to-end streaming analytics across all **66,935,021 network-flow records × 55 attributes** of **BigFlow-NIDS Version 2** (`13.034 GiB` CSV vs. `2.832 GiB` across 67 Parquet partitions) using memory-bounded `250,000`-row batches (`268` batches) on an 8-vCPU Linux runtime (`54.75 GB` RAM).
 
 ---
