@@ -21,7 +21,7 @@
 
 ## Capstone Report
 
-Full technical report: [PDF](report/FINAL_HPC_Capstone_Report_FlowPulse.pdf)
+Full technical report: [PDF](report/FlowPulse_BigFlow-NIDS_Report.pdf)
 
 ---
 
