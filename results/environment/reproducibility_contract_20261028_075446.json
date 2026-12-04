@@ -1,0 +1,32 @@
+{
+  "run_id": "20261028_075446",
+  "project_root": "/content/drive/MyDrive/BigFlow_NIDS_HPC",
+  "environment_snapshot_file": "/content/drive/MyDrive/BigFlow_NIDS_HPC/results/environment/environment_snapshot_20261028_075446.json",
+  "build_evidence_file": "/content/drive/MyDrive/BigFlow_NIDS_HPC/results/environment/c_build/toolchain_build_evidence_20261028_075446.json",
+  "smoke_test_checks_file": "/content/drive/MyDrive/BigFlow_NIDS_HPC/results/environment/c_build/build_smoke_test_checks_20261028_075446.json",
+  "human_readable_log_file": "/content/drive/MyDrive/BigFlow_NIDS_HPC/logs/environment_setup/environment_setup_20261028_075446.log",
+  "selected_c_compiler": "/usr/bin/cc",
+  "serial_compile_flags": [
+    "-O2",
+    "-std=c11",
+    "-Wall",
+    "-Wextra",
+    "-pedantic"
+  ],
+  "openmp_compile_flags": [
+    "-O2",
+    "-std=c11",
+    "-Wall",
+    "-Wextra",
+    "-pedantic",
+    "-fopenmp"
+  ],
+  "openmp_verified": true,
+  "serial_openmp_checksum_match": true,
+  "mpi_available": true,
+  "notes": [
+    "Smoke tests establish compiler/toolchain capability, not benchmark performance.",
+    "MPI availability is recorded but MPI is not required by this CPU-focused experiment design.",
+    "Repeat this notebook if the runtime, compiler, or relevant environment variables change."
+  ]
+}

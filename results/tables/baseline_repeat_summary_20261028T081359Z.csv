@@ -1,0 +1,2 @@
+storage_format,repeats,mean_wall_seconds,median_wall_seconds,std_wall_seconds,min_wall_seconds,max_wall_seconds,mean_rows_per_second,all_row_counts_match
+Parquet,3,124.19865509066676,123.81120172200008,1.5098633954842127,122.9202753290001,125.8644882210001,538988.0262544391,True

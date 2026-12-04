@@ -1,0 +1,14 @@
+{
+  "csv_read_parse_seconds": 534.986309797,
+  "parquet_read_decode_seconds": 13.45270172000005,
+  "csv_staged_end_to_end_seconds": 570.414492197,
+  "parquet_staged_end_to_end_seconds": 62.38943793699991,
+  "csv_conversion_seconds": 8.828074466000999,
+  "csv_kernel_seconds": 14.267448950997505,
+  "csv_aggregation_seconds": 25.811855673000196,
+  "parquet_conversion_seconds": 13.021125670002675,
+  "parquet_kernel_seconds": 11.243578419001778,
+  "parquet_aggregation_seconds": 24.811300216001428,
+  "csv_rows_ok": true,
+  "parquet_rows_ok": true
+}

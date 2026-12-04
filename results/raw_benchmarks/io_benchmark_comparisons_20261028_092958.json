@@ -1,0 +1,16 @@
+{
+  "run_id": "20261028_092958",
+  "csv_all_vs_parquet_all_wall_time_ratio": 3.86213626885602,
+  "csv_selected_vs_csv_all_wall_time_ratio": 0.3583679259200711,
+  "parquet_selected_vs_parquet_all_wall_time_ratio": 0.020675178040360002,
+  "csv_all_rows_ok": true,
+  "csv_selected_rows_ok": true,
+  "parquet_all_rows_ok": true,
+  "parquet_selected_rows_ok": true,
+  "selected_columns": [
+    "FLOW_START_MILLISECONDS",
+    "Label"
+  ],
+  "cache_condition": "warm_or_unknown; cold-cache not established",
+  "interpretation_warning": "CSV usecols is parsing projection; Parquet projection may skip column chunks. File-size throughput is a proxy only."
+}

@@ -1,0 +1,18 @@
+{
+  "probe_elements": 8000000,
+  "probe_total_seconds": 0.21028305600020758,
+  "iteration_seconds": [
+    0.02735529200003839,
+    0.025820709000072384,
+    0.025506081999992603,
+    0.02582840800005215,
+    0.025723524000113684,
+    0.026294086000007155,
+    0.026718193000078827,
+    0.026345430999981545
+  ],
+  "median_iteration_seconds": 0.026061247000029653,
+  "available_cpus": 8,
+  "perf_available": false,
+  "note": "In-memory diagnostic only; not part of the dataset benchmark."
+}

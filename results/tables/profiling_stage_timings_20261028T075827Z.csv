@@ -1,0 +1,13 @@
+format,stage,wall_seconds,scope,rows_processed,notes
+CSV,raw_sequential_io_scan,162.812128724,all bytes,,Raw byte scan; cache state uncontrolled.
+CSV,csv_read_parse,534.986309797,all rows,66935021.0,CSV I/O and parsing are combined by pandas.
+CSV,conversion,8.828074466000999,all rows / numeric columns,66935021.0,Explicit numeric conversion; instrumented stage.
+CSV,numerical_kernel,14.267448950997505,all rows / numeric columns,66935021.0,Finite mask preparation in batches.
+CSV,aggregation,25.811855673000196,all rows / numeric columns,66935021.0,Mergeable summary update.
+CSV,staged_end_to_end,570.414492197,all rows,66935021.0,Unattributed=521.51s
+Parquet,raw_sequential_io_scan,157.50272833100001,all partition bytes,,Sum of per-partition raw scans; cache state uncontrolled.
+Parquet,parquet_read_decode,13.45270172000005,all rows,66935021.0,Arrow batches decoded.
+Parquet,conversion,13.021125670002675,all rows / numeric columns,66935021.0,Arrow-to-Pandas plus numeric conversion.
+Parquet,numerical_kernel,11.243578419001778,all rows / numeric columns,66935021.0,Finite mask preparation in batches.
+Parquet,aggregation,24.811300216001428,all rows / numeric columns,66935021.0,Mergeable summary update.
+Parquet,staged_end_to_end,62.38943793699991,all rows,66935021.0,Unattributed=13.31s

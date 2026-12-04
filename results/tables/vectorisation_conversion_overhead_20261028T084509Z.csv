@@ -1,0 +1,3 @@
+storage_format,rows_processed,batches_processed,wall_seconds,explicit_conversion_seconds,other_io_parse_iteration_seconds,rows_per_second,rss_start_bytes,rss_end_bytes,peak_rss_observed_bytes,status
+CSV,66935021,268,622.0497551509998,8.232901724997191,613.8168534260026,107603.96647652698,809218048,800301056,1104109568,success
+Parquet,66935021,268,23.65584843600027,7.758478940999794,15.897369495000476,2829533.727403158,800301056,806584320,908587008,success

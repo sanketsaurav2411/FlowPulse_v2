@@ -1,0 +1,11 @@
+storage_format,implementation,threads,rows_pass,null_or_nan_count_pass,positive_infinity_count_pass,negative_infinity_count_pass,finite_count_pass,finite_min_pass,finite_max_pass,finite_sum_pass,all_checks_pass
+CSV,C_serial,1,True,True,True,True,True,True,True,True,True
+CSV,OpenMP,1,True,True,True,True,True,True,True,True,True
+CSV,OpenMP,2,True,True,True,True,True,True,True,True,True
+CSV,OpenMP,4,True,True,True,True,True,True,True,True,True
+CSV,OpenMP,8,True,True,True,True,True,True,True,True,True
+Parquet,C_serial,1,True,True,True,True,True,True,True,True,True
+Parquet,OpenMP,1,True,True,True,True,True,True,True,True,True
+Parquet,OpenMP,2,True,True,True,True,True,True,True,True,True
+Parquet,OpenMP,4,True,True,True,True,True,True,True,True,True
+Parquet,OpenMP,8,True,True,True,True,True,True,True,True,True

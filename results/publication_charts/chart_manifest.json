@@ -1,0 +1,139 @@
+{
+  "generated_charts": [
+    {
+      "chart": "fig01_dataset_class_distribution.png",
+      "path": "results\\publication_charts\\fig01_dataset_class_distribution.png",
+      "submission_copy": "submission\\performance_plots\\fig01_dataset_class_distribution.png",
+      "sources": [
+        "baseline_category_counts_20261028T081359Z.csv",
+        "parquet_partition_summary.csv"
+      ],
+      "report_section": "Section 2: Starting Point / Baseline",
+      "presentation_slide": "Slide 2"
+    },
+    {
+      "chart": "fig02_parquet_partition_profile.png",
+      "path": "results\\publication_charts\\fig02_parquet_partition_profile.png",
+      "submission_copy": "submission\\performance_plots\\fig02_parquet_partition_profile.png",
+      "sources": [
+        "parquet_partition_summary.csv",
+        "parquet_partition_io_20261028_092958.csv"
+      ],
+      "report_section": "Section 2 & Section 5",
+      "presentation_slide": "Slide 6"
+    },
+    {
+      "chart": "fig03_baseline_csv_vs_parquet.png",
+      "path": "results\\publication_charts\\fig03_baseline_csv_vs_parquet.png",
+      "submission_copy": "submission\\performance_plots\\fig03_baseline_csv_vs_parquet.png",
+      "sources": [
+        "baseline_csv_vs_parquet_20261028T081359Z.csv",
+        "baseline_repeat_summary_20261028T081359Z.csv",
+        "baseline_repeat_observations_20261028T081359Z.csv"
+      ],
+      "report_section": "Section 2: Starting Point / Baseline",
+      "presentation_slide": "Slide 2"
+    },
+    {
+      "chart": "fig04_profiling_stage_decomposition.png",
+      "path": "results\\publication_charts\\fig04_profiling_stage_decomposition.png",
+      "submission_copy": "submission\\performance_plots\\fig04_profiling_stage_decomposition.png",
+      "sources": [
+        "profiling_stage_timings_20261028T075827Z.csv",
+        "profiling_resource_measurements_20261028T075827Z.csv"
+      ],
+      "report_section": "Section 5: Performance Analysis",
+      "presentation_slide": "Slide 3"
+    },
+    {
+      "chart": "fig05_vectorisation_compute_vs_e2e.png",
+      "path": "results\\publication_charts\\fig05_vectorisation_compute_vs_e2e.png",
+      "submission_copy": "submission\\performance_plots\\fig05_vectorisation_compute_vs_e2e.png",
+      "sources": [
+        "vectorisation_implementation_comparison_20261028T084509Z.csv"
+      ],
+      "report_section": "Section 4 & Section 6",
+      "presentation_slide": "Slide 4"
+    },
+    {
+      "chart": "fig06_vectorisation_conversion_and_memory.png",
+      "path": "results\\publication_charts\\fig06_vectorisation_conversion_and_memory.png",
+      "submission_copy": "submission\\performance_plots\\fig06_vectorisation_conversion_and_memory.png",
+      "sources": [
+        "vectorisation_conversion_overhead_20261028T084509Z.csv",
+        "vectorisation_implementation_comparison_20261028T084509Z.csv"
+      ],
+      "report_section": "Section 4 & Section 6",
+      "presentation_slide": "Slide 4"
+    },
+    {
+      "chart": "fig07_parallel_openmp_scaling_week13.png",
+      "path": "results\\publication_charts\\fig07_parallel_openmp_scaling_week13.png",
+      "submission_copy": "submission\\performance_plots\\fig07_parallel_openmp_scaling_week13.png",
+      "sources": [
+        "parallel_repeat_summary_20261028T080037Z.csv",
+        "parallel_thread_scaling_20261028T080037Z.csv"
+      ],
+      "report_section": "Section 5 & Section 6",
+      "presentation_slide": "Slide 5"
+    },
+    {
+      "chart": "fig08_parallel_8thread_collapse_and_e2e.png",
+      "path": "results\\publication_charts\\fig08_parallel_8thread_collapse_and_e2e.png",
+      "submission_copy": "submission\\performance_plots\\fig08_parallel_8thread_collapse_and_e2e.png",
+      "sources": [
+        "parallel_repeat_observations_20261028T080037Z.csv",
+        "parallel_repeat_summary_20261028T080037Z.csv"
+      ],
+      "report_section": "Section 5 & Section 6",
+      "presentation_slide": "Slide 5"
+    },
+    {
+      "chart": "fig09_io_projection_benchmark.png",
+      "path": "results\\publication_charts\\fig09_io_projection_benchmark.png",
+      "submission_copy": "submission\\performance_plots\\fig09_io_projection_benchmark.png",
+      "sources": [
+        "io_repeat_summary_20261028_092958.csv"
+      ],
+      "report_section": "Section 4 & Section 6",
+      "presentation_slide": "Slide 6"
+    },
+    {
+      "chart": "fig10_io_first_run_vs_repeats_and_rss.png",
+      "path": "results\\publication_charts\\fig10_io_first_run_vs_repeats_and_rss.png",
+      "submission_copy": "submission\\performance_plots\\fig10_io_first_run_vs_repeats_and_rss.png",
+      "sources": [
+        "io_benchmark_table_20261028_092958.csv",
+        "io_repeat_observations_20261028_092958.csv"
+      ],
+      "report_section": "Section 5 & Section 6",
+      "presentation_slide": "Slide 6"
+    },
+    {
+      "chart": "fig11_correctness_precision_audit.png",
+      "path": "results\\publication_charts\\fig11_correctness_precision_audit.png",
+      "submission_copy": "submission\\performance_plots\\fig11_correctness_precision_audit.png",
+      "sources": [
+        "vectorisation_correctness_20261028T084509Z.csv",
+        "parallel_correctness_20261028T080037Z.csv",
+        "final_correctness_and_coverage_gate_20261028T130007Z.csv"
+      ],
+      "report_section": "Section 5 & Section 7",
+      "presentation_slide": "Slide 7"
+    },
+    {
+      "chart": "fig12_executive_hpc_summary_dashboard.png",
+      "path": "results\\publication_charts\\fig12_executive_hpc_summary_dashboard.png",
+      "submission_copy": "submission\\performance_plots\\fig12_executive_hpc_summary_dashboard.png",
+      "sources": [
+        "io_repeat_summary_20261028_092958.csv",
+        "profiling_stage_timings_20261028T075827Z.csv",
+        "vectorisation_implementation_comparison_20261028T084509Z.csv",
+        "parallel_repeat_summary_20261028T080037Z.csv"
+      ],
+      "report_section": "Section 6 & Section 7",
+      "presentation_slide": "Slide 8"
+    }
+  ],
+  "count": 12
+}

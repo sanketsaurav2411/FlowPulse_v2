@@ -1,0 +1,133 @@
+{
+  "run_id": "20261028_075446",
+  "compiler_candidates": [
+    "/usr/bin/cc",
+    "/usr/bin/gcc"
+  ],
+  "selected_c_compiler": "/usr/bin/cc",
+  "serial": {
+    "source": "/content/drive/MyDrive/BigFlow_NIDS_HPC/results/environment/c_build/environment_serial_smoke.c",
+    "binary": "/content/drive/MyDrive/BigFlow_NIDS_HPC/results/environment/c_build/environment_serial_smoke",
+    "flags": [
+      "-O2",
+      "-std=c11",
+      "-Wall",
+      "-Wextra",
+      "-pedantic"
+    ],
+    "compile": {
+      "command": [
+        "/usr/bin/cc",
+        "-O2",
+        "-std=c11",
+        "-Wall",
+        "-Wextra",
+        "-pedantic",
+        "/content/drive/MyDrive/BigFlow_NIDS_HPC/results/environment/c_build/environment_serial_smoke.c",
+        "-o",
+        "/content/drive/MyDrive/BigFlow_NIDS_HPC/results/environment/c_build/environment_serial_smoke"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": "",
+      "timed_out": false
+    },
+    "run": {
+      "command": [
+        "/content/drive/MyDrive/BigFlow_NIDS_HPC/results/environment/c_build/environment_serial_smoke",
+        "1000000"
+      ],
+      "returncode": 0,
+      "stdout": "mode=serial\nn=1000000\nchecksum=47999055",
+      "stderr": "",
+      "timed_out": false
+    },
+    "success": true
+  },
+  "openmp": {
+    "source": "/content/drive/MyDrive/BigFlow_NIDS_HPC/results/environment/c_build/environment_openmp_smoke.c",
+    "binary": "/content/drive/MyDrive/BigFlow_NIDS_HPC/results/environment/c_build/environment_openmp_smoke",
+    "flags": [
+      "-O2",
+      "-std=c11",
+      "-Wall",
+      "-Wextra",
+      "-pedantic",
+      "-fopenmp"
+    ],
+    "compile": {
+      "command": [
+        "/usr/bin/cc",
+        "-O2",
+        "-std=c11",
+        "-Wall",
+        "-Wextra",
+        "-pedantic",
+        "-fopenmp",
+        "/content/drive/MyDrive/BigFlow_NIDS_HPC/results/environment/c_build/environment_openmp_smoke.c",
+        "-o",
+        "/content/drive/MyDrive/BigFlow_NIDS_HPC/results/environment/c_build/environment_openmp_smoke"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": "",
+      "timed_out": false
+    },
+    "run_default": {
+      "command": [
+        "/content/drive/MyDrive/BigFlow_NIDS_HPC/results/environment/c_build/environment_openmp_smoke",
+        "1000000"
+      ],
+      "returncode": 0,
+      "stdout": "mode=openmp\nopenmp_version=201511\nthreads=8\nn=1000000\nchecksum=47999055",
+      "stderr": "",
+      "timed_out": false
+    },
+    "run_with_OMP_NUM_THREADS_4": {
+      "command": [
+        "/content/drive/MyDrive/BigFlow_NIDS_HPC/results/environment/c_build/environment_openmp_smoke",
+        "1000000"
+      ],
+      "returncode": 0,
+      "stdout": "mode=openmp\nopenmp_version=201511\nthreads=4\nn=1000000\nchecksum=47999055",
+      "stderr": "",
+      "environment": {
+        "OMP_NUM_THREADS": "4"
+      }
+    },
+    "success": true,
+    "no_openmp_fallback_compile": {
+      "command": [
+        "/usr/bin/cc",
+        "-O2",
+        "-std=c11",
+        "-Wall",
+        "-Wextra",
+        "-pedantic",
+        "/content/drive/MyDrive/BigFlow_NIDS_HPC/results/environment/c_build/environment_openmp_smoke.c",
+        "-o",
+        "/content/drive/MyDrive/BigFlow_NIDS_HPC/results/environment/c_build/environment_openmp_source_serial_fallback"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": "",
+      "timed_out": false
+    },
+    "no_openmp_fallback_run": {
+      "command": [
+        "/content/drive/MyDrive/BigFlow_NIDS_HPC/results/environment/c_build/environment_openmp_source_serial_fallback",
+        "1000000"
+      ],
+      "returncode": 0,
+      "stdout": "mode=serial_fallback_no_openmp\nopenmp_version=unavailable\nthreads=1\nn=1000000\nchecksum=47999055",
+      "stderr": "",
+      "timed_out": false
+    }
+  },
+  "mpi": {
+    "mpicc_path": "/usr/bin/mpicc",
+    "mpirun_path": "/usr/bin/mpirun",
+    "mpiexec_path": "/usr/bin/mpiexec",
+    "mpi4py": "NOT AVAILABLE (ModuleNotFoundError: No module named 'mpi4py')"
+  }
+}

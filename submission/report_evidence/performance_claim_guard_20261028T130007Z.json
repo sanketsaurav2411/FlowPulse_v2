@@ -1,0 +1,16 @@
+{
+  "run_id": "20261028T130007Z",
+  "cache_efficiency_directly_measured": false,
+  "memory_bandwidth_directly_measured": false,
+  "hardware_cache_miss_counters_available_in_this_notebook": false,
+  "allowed_claims": [
+    "Report observed elapsed times, throughput, speedup and repeat variability where measured.",
+    "Discuss cache/I/O/compute bottlenecks as hypotheses supported by available stage timings.",
+    "State that cache efficiency and memory bandwidth were not directly measured if no counters are available."
+  ],
+  "prohibited_overclaims": [
+    "Do not claim memory-bandwidth saturation from wall time alone.",
+    "Do not call an I/O scan cold-cache unless cache conditions were controlled and verified.",
+    "Do not compare kernel-only speedup with end-to-end speedup as though they were the same metric."
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "dataset_name": "BigFlow-NIDS",
+  "version": 2,
+  "repository_url": "https://data.mendeley.com/datasets/nv729tbdgz/2",
+  "doi": "10.17632/nv729tbdgz.2",
+  "reported_publication_date": "2026-01-22",
+  "reported_license": "CC BY 4.0",
+  "reported_rows": 66935021,
+  "reported_attributes": 55,
+  "verified_attack_labels_total": 32,
+  "verified_benign_rows": 36596560,
+  "verified_attack_rows": 30338461,
+  "verified_attack_categories_excluding_benign": 31,
+  "reported_csv_archive": {
+    "filename": "BigFlow-NIDS-CSV.zip",
+    "uncompressed_csv_filename": "BigFlow-NIDS-V2.csv",
+    "uncompressed_csv_bytes": 13995435340
+  },
+  "reported_parquet_archive": {
+    "filename": "BigFlow-NIDS-V2-Merged-Parquet.zip",
+    "partition_count": 67,
+    "total_parquet_bytes": 3040466914,
+    "distinct_schema_signatures": 2,
+    "schema_match_counts": {
+      "schema_group_1_int64": 14,
+      "schema_group_2_double": 53
+    }
+  },
+  "download_status": "VERIFIED_AND_EXTRACTED",
+  "actual_file_inventory": {
+    "csv_files": 1,
+    "parquet_partitions": 67
+  },
+  "actual_schema": {
+    "columns": 55,
+    "numeric_columns": 52,
+    "string_or_categorical_columns": ["IPV4_SRC_ADDR", "IPV4_DST_ADDR", "Attack"],
+    "mixed_type_columns": ["SRC_TO_DST_SECOND_BYTES", "DST_TO_SRC_SECOND_BYTES"]
+  },
+  "actual_row_count": 66935021,
+  "checksums": {
+    "outer_archive_filename": "BigFlow-NIDS.zip",
+    "outer_archive_sha256": "d7012a3fbfb38b97e994892de7869ada410154715a7e294acd877b00f97e3e4b"
+  },
+  "last_updated_utc": "2026-11-26T00:00:00+00:00"
+}

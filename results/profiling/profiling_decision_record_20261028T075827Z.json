@@ -1,0 +1,38 @@
+{
+  "run_id": "20261028T075827Z",
+  "stage_results_found": [
+    {
+      "stage_result": "csv_read_result",
+      "rows_processed": 66935021,
+      "wall_seconds": 534.986309797
+    },
+    {
+      "stage_result": "parquet_read_result",
+      "rows_processed": 66935021,
+      "wall_seconds": 13.45270172000005
+    },
+    {
+      "stage_result": "csv_stage_result",
+      "rows_processed": 66935021,
+      "end_to_end_wall_seconds": 570.414492197,
+      "conversion_seconds": 8.828074466000999,
+      "kernel_seconds": 14.267448950997505,
+      "aggregation_seconds": 25.811855673000196
+    },
+    {
+      "stage_result": "pq_stage_result",
+      "rows_processed": 66935021,
+      "end_to_end_wall_seconds": 62.38943793699991,
+      "conversion_seconds": 13.021125670002675,
+      "kernel_seconds": 11.243578419001778,
+      "aggregation_seconds": 24.811300216001428
+    }
+  ],
+  "interpretation_constraints": [
+    "CSV read/parse combines I/O and parsing.",
+    "Parquet read/decode and CSV parse are not identical workloads.",
+    "Wall time alone does not establish memory bandwidth saturation, cache misses, or physical disk bandwidth.",
+    "Use the measured stage breakdown to choose the next optimisation; retain neutral/negative outcomes."
+  ],
+  "next_step": "Choose an optimisation only when the relevant stage is measured and material to end-to-end time."
+}

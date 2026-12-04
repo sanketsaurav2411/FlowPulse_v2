@@ -1,0 +1,10 @@
+{
+  "run_id": "20261028T084509Z",
+  "raw_json": "/content/drive/MyDrive/BigFlow_NIDS_HPC/results/raw_benchmarks/vectorisation_full_data_20261028T084509Z.json",
+  "tables": {
+    "implementation_table": "/content/drive/MyDrive/BigFlow_NIDS_HPC/results/tables/vectorisation_implementation_comparison_20261028T084509Z.csv",
+    "correctness_table": "/content/drive/MyDrive/BigFlow_NIDS_HPC/results/tables/vectorisation_correctness_20261028T084509Z.csv",
+    "numeric_summaries": "/content/drive/MyDrive/BigFlow_NIDS_HPC/results/tables/vectorisation_numeric_summaries_20261028T084509Z.csv",
+    "conversion_table": "/content/drive/MyDrive/BigFlow_NIDS_HPC/results/tables/vectorisation_conversion_overhead_20261028T084509Z.csv"
+  }
+}

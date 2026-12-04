@@ -1,0 +1,5 @@
+COMMAND: /usr/bin/gcc -O3 -std=c11 -fPIC -shared /content/drive/MyDrive/BigFlow_NIDS_HPC/src/parallel_kernel.c -o /content/drive/MyDrive/BigFlow_NIDS_HPC/results/environment/c_build/libsummary_serial.so -lm
+RETURN_CODE: 0
+STDOUT:
+
+STDERR:

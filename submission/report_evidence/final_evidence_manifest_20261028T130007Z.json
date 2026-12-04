@@ -1,0 +1,121 @@
+{
+  "consolidation_run_id": "20261028T130007Z",
+  "timestamp_utc": "2026-10-28T13:00:20.698527+00:00",
+  "project_root": "/content/drive/MyDrive/BigFlow_NIDS_HPC",
+  "expected_rows": 66935021,
+  "selected_artifacts": {
+    "baseline_table": "/content/drive/MyDrive/BigFlow_NIDS_HPC/results/tables/baseline_csv_vs_parquet_20261028T081359Z.csv",
+    "vectorisation_table": "/content/drive/MyDrive/BigFlow_NIDS_HPC/results/tables/vectorisation_implementation_comparison_20261028T084509Z.csv",
+    "vectorisation_correctness": "/content/drive/MyDrive/BigFlow_NIDS_HPC/results/tables/vectorisation_correctness_20261028T084509Z.csv",
+    "vectorisation_conversion": "/content/drive/MyDrive/BigFlow_NIDS_HPC/results/tables/vectorisation_conversion_overhead_20261028T084509Z.csv",
+    "parallel_table": "/content/drive/MyDrive/BigFlow_NIDS_HPC/results/tables/parallel_thread_scaling_20261028T080037Z.csv",
+    "parallel_correctness": "/content/drive/MyDrive/BigFlow_NIDS_HPC/results/tables/parallel_correctness_20261028T080037Z.csv",
+    "io_table": "/content/drive/MyDrive/BigFlow_NIDS_HPC/results/tables/io_benchmark_table_20261028_092958.csv",
+    "io_partition_table": "/content/drive/MyDrive/BigFlow_NIDS_HPC/results/tables/parquet_partition_io_20261028_092958.csv",
+    "baseline_manifest": "/content/drive/MyDrive/BigFlow_NIDS_HPC/results/raw_benchmarks/baseline_full_dataset_20261028T081359Z.json",
+    "profiling_summary": "/content/drive/MyDrive/BigFlow_NIDS_HPC/results/profiling/bottleneck_evidence_summary_20261028T075827Z.json",
+    "profiling_manifest": null,
+    "vectorisation_manifest": "/content/drive/MyDrive/BigFlow_NIDS_HPC/results/raw_benchmarks/vectorisation_full_data_20261028T084509Z.json",
+    "parallel_manifest": "/content/drive/MyDrive/BigFlow_NIDS_HPC/results/raw_benchmarks/parallel_full_data_20261028T080037Z.json",
+    "io_manifest": "/content/drive/MyDrive/BigFlow_NIDS_HPC/results/raw_benchmarks/io_benchmark_full_dataset_20261028_092958.json"
+  },
+  "candidate_artifacts": {
+    "baseline_table": [
+      "/content/drive/MyDrive/BigFlow_NIDS_HPC/results/tables/baseline_csv_vs_parquet_20261028T081359Z.csv"
+    ],
+    "vectorisation_table": [
+      "/content/drive/MyDrive/BigFlow_NIDS_HPC/results/tables/vectorisation_implementation_comparison_20261028T084509Z.csv"
+    ],
+    "vectorisation_correctness": [
+      "/content/drive/MyDrive/BigFlow_NIDS_HPC/results/tables/vectorisation_correctness_20261028T084509Z.csv"
+    ],
+    "vectorisation_conversion": [
+      "/content/drive/MyDrive/BigFlow_NIDS_HPC/results/tables/vectorisation_conversion_overhead_20261028T084509Z.csv"
+    ],
+    "parallel_table": [
+      "/content/drive/MyDrive/BigFlow_NIDS_HPC/results/tables/parallel_thread_scaling_20261028T080037Z.csv"
+    ],
+    "parallel_correctness": [
+      "/content/drive/MyDrive/BigFlow_NIDS_HPC/results/tables/parallel_correctness_20261028T080037Z.csv"
+    ],
+    "io_table": [
+      "/content/drive/MyDrive/BigFlow_NIDS_HPC/results/tables/io_benchmark_table_20261028_092958.csv"
+    ],
+    "io_partition_table": [
+      "/content/drive/MyDrive/BigFlow_NIDS_HPC/results/tables/parquet_partition_io_20261028_092958.csv"
+    ],
+    "baseline_manifest": [
+      "/content/drive/MyDrive/BigFlow_NIDS_HPC/results/raw_benchmarks/baseline_full_dataset_20261028T081359Z.json"
+    ],
+    "profiling_summary": [
+      "/content/drive/MyDrive/BigFlow_NIDS_HPC/results/profiling/bottleneck_evidence_summary_20261028T075827Z.json"
+    ],
+    "profiling_manifest": [],
+    "vectorisation_manifest": [
+      "/content/drive/MyDrive/BigFlow_NIDS_HPC/results/raw_benchmarks/vectorisation_full_data_20261028T084509Z.json"
+    ],
+    "parallel_manifest": [
+      "/content/drive/MyDrive/BigFlow_NIDS_HPC/results/raw_benchmarks/parallel_full_data_20261028T080037Z.json"
+    ],
+    "io_manifest": [
+      "/content/drive/MyDrive/BigFlow_NIDS_HPC/results/raw_benchmarks/io_benchmark_full_dataset_20261028_092958.json"
+    ]
+  },
+  "coverage_correctness_gate": [
+    {
+      "experiment": "Baseline",
+      "artifact_available": true,
+      "all_rows_match_expected": true,
+      "correctness_checks_pass": null,
+      "eligible_for_performance_claim": true,
+      "notes": "Coverage and required checks pass"
+    },
+    {
+      "experiment": "Vectorisation",
+      "artifact_available": true,
+      "all_rows_match_expected": true,
+      "correctness_checks_pass": true,
+      "eligible_for_performance_claim": true,
+      "notes": "Coverage and required checks pass"
+    },
+    {
+      "experiment": "Parallel processing",
+      "artifact_available": true,
+      "all_rows_match_expected": true,
+      "correctness_checks_pass": true,
+      "eligible_for_performance_claim": true,
+      "notes": "Coverage and required checks pass"
+    },
+    {
+      "experiment": "I/O benchmarks",
+      "artifact_available": true,
+      "all_rows_match_expected": true,
+      "correctness_checks_pass": null,
+      "eligible_for_performance_claim": true,
+      "notes": "Coverage and required checks pass"
+    }
+  ],
+  "exported_tables": [
+    "/content/drive/MyDrive/BigFlow_NIDS_HPC/submission/benchmark_tables/final_baseline_20261028T130007Z.csv",
+    "/content/drive/MyDrive/BigFlow_NIDS_HPC/submission/benchmark_tables/final_vectorisation_20261028T130007Z.csv",
+    "/content/drive/MyDrive/BigFlow_NIDS_HPC/submission/benchmark_tables/final_parallel_20261028T130007Z.csv",
+    "/content/drive/MyDrive/BigFlow_NIDS_HPC/submission/benchmark_tables/final_io_20261028T130007Z.csv",
+    "/content/drive/MyDrive/BigFlow_NIDS_HPC/submission/benchmark_tables/final_coverage_gate_20261028T130007Z.csv",
+    "/content/drive/MyDrive/BigFlow_NIDS_HPC/submission/benchmark_tables/final_amdahl_20261028T130007Z.csv",
+    "/content/drive/MyDrive/BigFlow_NIDS_HPC/submission/benchmark_tables/final_profiling_summary_20261028T130007Z.csv"
+  ],
+  "plots_generated_and_copied": [
+    "/content/drive/MyDrive/BigFlow_NIDS_HPC/submission/performance_plots/final_baseline_wall_time_20261028T130007Z.png",
+    "/content/drive/MyDrive/BigFlow_NIDS_HPC/submission/performance_plots/final_vectorisation_speedup_20261028T130007Z.png",
+    "/content/drive/MyDrive/BigFlow_NIDS_HPC/submission/performance_plots/final_openmp_kernel_scaling_20261028T130007Z.png",
+    "/content/drive/MyDrive/BigFlow_NIDS_HPC/submission/performance_plots/final_io_scan_wall_time_20261028T130007Z.png"
+  ],
+  "report_scaffold": "/content/drive/MyDrive/BigFlow_NIDS_HPC/submission/report_evidence/final_results_analysis_20261028T130007Z.md",
+  "limitations": [
+    "No experiment was rerun by this consolidation notebook.",
+    "Latest matching artifact selected by modification time; selected paths are recorded.",
+    "No claim of cold-cache execution unless independently established.",
+    "Measurements with different boundaries are not merged into a single ranking.",
+    "A missing correctness table is not treated as a pass."
+  ]
+}

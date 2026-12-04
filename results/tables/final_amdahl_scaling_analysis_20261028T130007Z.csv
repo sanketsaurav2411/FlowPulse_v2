@@ -1,0 +1,9 @@
+storage_format,threads,c_serial_kernel_seconds,openmp_kernel_seconds,observed_kernel_speedup_vs_c_serial,idealised_amdahl_serial_fraction_estimate,assumptions
+CSV,1,0.2896726699950704,0.1148717409978417,2.521705229491673,,Same kernel and data; estimate only; overhead and scheduling can violate Amdahl assumptions
+CSV,2,0.2896726699950704,0.1113131429997338,2.602322261224473,-0.23145567718467808,Same kernel and data; estimate only; overhead and scheduling can violate Amdahl assumptions
+CSV,4,0.2896726699950704,0.1248552990032294,2.320067088122371,0.2413626916908392,Same kernel and data; estimate only; overhead and scheduling can violate Amdahl assumptions
+CSV,8,0.2896726699950704,1.9954556369984855,0.14516617890377598,,Same kernel and data; estimate only; overhead and scheduling can violate Amdahl assumptions
+Parquet,1,0.2830297180016714,0.1003178409964675,2.821329837148686,,Same kernel and data; estimate only; overhead and scheduling can violate Amdahl assumptions
+Parquet,2,0.2830297180016714,0.081805622997308,3.4597831742077827,-0.42192909228828834,Same kernel and data; estimate only; overhead and scheduling can violate Amdahl assumptions
+Parquet,4,0.2830297180016714,0.0749757920057163,3.7749480256252936,0.019872412621930808,Same kernel and data; estimate only; overhead and scheduling can violate Amdahl assumptions
+Parquet,8,0.2830297180016714,1.062156335000509,0.26646709968691734,,Same kernel and data; estimate only; overhead and scheduling can violate Amdahl assumptions

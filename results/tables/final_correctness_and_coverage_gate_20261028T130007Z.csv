@@ -1,0 +1,5 @@
+experiment,artifact_available,all_rows_match_expected,correctness_checks_pass,eligible_for_performance_claim,notes
+Baseline,True,True,,True,Coverage and required checks pass
+Vectorisation,True,True,True,True,Coverage and required checks pass
+Parallel processing,True,True,True,True,Coverage and required checks pass
+I/O benchmarks,True,True,,True,Coverage and required checks pass

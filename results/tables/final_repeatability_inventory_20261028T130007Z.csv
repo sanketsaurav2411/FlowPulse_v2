@@ -1,0 +1,5 @@
+experiment,summary_found,path,minimum_repeats_in_any_group,repeatability_established,note
+baseline,True,/content/drive/MyDrive/BigFlow_NIDS_HPC/results/tables/baseline_repeat_summary_20261028T081359Z.csv,3.0,True,Report median and spread; do not combine different runtime sessions blindly
+vectorisation,False,,,False,Run the repeated benchmark cell
+parallel,True,/content/drive/MyDrive/BigFlow_NIDS_HPC/results/tables/parallel_repeat_summary_20261028T080037Z.csv,3.0,True,Report median and spread; do not combine different runtime sessions blindly
+io,True,/content/drive/MyDrive/BigFlow_NIDS_HPC/results/tables/io_repeat_summary_20261028_092958.csv,3.0,True,Report median and spread; do not combine different runtime sessions blindly

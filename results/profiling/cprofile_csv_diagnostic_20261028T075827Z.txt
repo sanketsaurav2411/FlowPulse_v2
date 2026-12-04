@@ -1,0 +1,48 @@
+         20013 function calls (19497 primitive calls) in 0.064 seconds
+
+   Ordered by: cumulative time
+   List reduced from 157 to 40 due to restriction <40>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+      6/5    0.000    0.000    0.100    0.020 /usr/local/lib/python3.13/dist-packages/IPython/core/interactiveshell.py:3512(run_code)
+        5    0.000    0.000    0.100    0.020 {built-in method builtins.exec}
+       52    0.002    0.000    0.035    0.001 /usr/local/lib/python3.13/dist-packages/pandas/core/base.py:541(to_numpy)
+      154    0.021    0.000    0.021    0.000 {built-in method numpy.asarray}
+      156    0.017    0.000    0.017    0.000 {method 'reduce' of 'numpy.ufunc' objects}
+      103    0.002    0.000    0.010    0.000 /usr/local/lib/python3.13/dist-packages/pandas/core/series.py:389(__init__)
+       51    0.000    0.000    0.008    0.000 /usr/local/lib/python3.13/dist-packages/pandas/core/dtypes/missing.py:101(isna)
+       51    0.001    0.000    0.008    0.000 /usr/local/lib/python3.13/dist-packages/pandas/core/dtypes/missing.py:184(_isna)
+        1    0.000    0.000    0.007    0.007 /tmp/ipykernel_477/2297429729.py:1(<cell line: 0>)
+       52    0.000    0.000    0.006    0.000 {method 'min' of 'numpy.ndarray' objects}
+       52    0.000    0.000    0.006    0.000 /usr/local/lib/python3.13/dist-packages/numpy/_core/_methods.py:47(_amin)
+       52    0.001    0.000    0.006    0.000 /usr/local/lib/python3.13/dist-packages/pandas/core/tools/numeric.py:44(to_numeric)
+       52    0.000    0.000    0.006    0.000 {method 'sum' of 'numpy.ndarray' objects}
+       52    0.000    0.000    0.006    0.000 /usr/local/lib/python3.13/dist-packages/numpy/_core/_methods.py:51(_sum)
+       52    0.000    0.000    0.005    0.000 {method 'max' of 'numpy.ndarray' objects}
+       52    0.000    0.000    0.005    0.000 /usr/local/lib/python3.13/dist-packages/numpy/_core/_methods.py:43(_amax)
+       52    0.000    0.000    0.004    0.000 /usr/local/lib/python3.13/dist-packages/pandas/core/frame.py:4062(__getitem__)
+       52    0.000    0.000    0.003    0.000 /usr/local/lib/python3.13/dist-packages/pandas/core/frame.py:4626(_get_item_cache)
+       52    0.000    0.000    0.003    0.000 /usr/local/lib/python3.13/dist-packages/pandas/core/frame.py:3983(_ixs)
+       51    0.000    0.000    0.002    0.000 {built-in method numpy.asanyarray}
+4332/4229    0.001    0.000    0.002    0.000 {built-in method builtins.isinstance}
+      205    0.001    0.000    0.002    0.000 /usr/local/lib/python3.13/dist-packages/pandas/core/generic.py:6284(__getattr__)
+      103    0.001    0.000    0.002    0.000 /usr/local/lib/python3.13/dist-packages/pandas/core/construction.py:517(sanitize_array)
+      311    0.001    0.000    0.002    0.000 /usr/local/lib/python3.13/dist-packages/pandas/core/generic.py:6301(__setattr__)
+      103    0.000    0.000    0.002    0.000 /usr/local/lib/python3.13/dist-packages/pandas/core/internals/managers.py:1863(from_array)
+       51    0.001    0.000    0.001    0.000 /usr/local/lib/python3.13/dist-packages/pandas/core/dtypes/missing.py:261(_isna_array)
+      102    0.000    0.000    0.001    0.000 /usr/local/lib/python3.13/dist-packages/pandas/core/indexes/base.py:5437(_can_hold_identifiers_and_holds_name)
+       52    0.000    0.000    0.001    0.000 /usr/local/lib/python3.13/dist-packages/pandas/core/frame.py:4608(_box_col_values)
+      103    0.000    0.000    0.001    0.000 /usr/local/lib/python3.13/dist-packages/pandas/_config/config.py:145(_get_option)
+      462    0.000    0.000    0.001    0.000 /usr/local/lib/python3.13/dist-packages/pandas/core/dtypes/generic.py:42(_instancecheck)
+      155    0.001    0.000    0.001    0.000 /usr/local/lib/python3.13/dist-packages/pandas/core/generic.py:278(__init__)
+       52    0.001    0.000    0.001    0.000 /usr/local/lib/python3.13/dist-packages/pandas/core/internals/managers.py:1012(iget)
+ 1391/979    0.001    0.000    0.001    0.000 {built-in method builtins.len}
+      103    0.000    0.000    0.001    0.000 /usr/local/lib/python3.13/dist-packages/pandas/core/generic.py:807(_set_axis)
+      103    0.000    0.000    0.001    0.000 /usr/local/lib/python3.13/dist-packages/pandas/core/series.py:784(name)
+      102    0.000    0.000    0.001    0.000 /usr/local/lib/python3.13/dist-packages/pandas/core/dtypes/common.py:536(is_string_dtype)
+       52    0.000    0.000    0.001    0.000 /usr/local/lib/python3.13/dist-packages/pandas/core/frame.py:678(_constructor_sliced_from_mgr)
+       51    0.000    0.000    0.001    0.000 /usr/local/lib/python3.13/dist-packages/pandas/core/dtypes/cast.py:1722(can_hold_element)
+      103    0.000    0.000    0.001    0.000 /usr/local/lib/python3.13/dist-packages/pandas/core/internals/blocks.py:2716(new_block)
+       52    0.000    0.000    0.001    0.000 /usr/local/lib/python3.13/dist-packages/pandas/core/generic.py:6236(__finalize__)
+
+

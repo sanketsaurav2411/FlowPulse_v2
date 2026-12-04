@@ -1,0 +1,9 @@
+{
+  "serial_compile_and_run_ok": true,
+  "openmp_compile_and_run_ok": true,
+  "serial_checksum": "47999055",
+  "openmp_checksum": "47999055",
+  "checksums_match": true,
+  "mpi_compiler_available": true,
+  "mpi_launcher_available": true
+}

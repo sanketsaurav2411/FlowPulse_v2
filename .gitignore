@@ -1,0 +1,40 @@
+# Large media & raw datasets
+*.mp4
+data/
+
+# Python caches & environments
+__pycache__/
+*.py[cod]
+*.pyd
+.Python
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Compiled binaries & profiler outputs
+*.so
+*.dll
+*.exe
+*.prof
+results/environment/c_build/environment_serial_smoke
+results/environment/c_build/environment_openmp_smoke
+results/environment/c_build/environment_openmp_source_serial_fallback
+results/environment/c_build/openmp_probe
+results/environment/c_build/stream_triad_probe
+
+# OS / IDE / secrets
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+.env
+.env.*
+!.env.example
