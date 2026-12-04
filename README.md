@@ -66,7 +66,7 @@ FlowPulse_v2/
    cd FlowPulse_v2
    pip install -r requirements.txt
    ```
-2. **Download the dataset:** Fetch **BigFlow-NIDS Version 2** from [Mendeley Data](https://data.mendeley.com/datasets/nv729tbdgz/2) (`DOI: 10.17632/nv729tbdgz.2`) and place it under `data/` (gitignored).
+2. **Download the dataset:** Fetch **BigFlow-NIDS Version 2** from [Mendeley Data](https://data.mendeley.com/datasets/nv729tbdgz/2) (`DOI: 10.17632/nv729tbdgz.2`) and place it under `data/` (gitignored due to large data size).
 3. **Configure your storage root:** In Google Colab, mount your own Google Drive (`drive.mount('/content/drive')`) or set `BIGFLOW_PROJECT_ROOT` to your local/Drive project directory. No API keys or external credentials are required.
 4. **Verify offline artifacts & kernels:**
    ```bash
