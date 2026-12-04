@@ -47,7 +47,7 @@ FlowPulse_v2/
 ├── configs/          # Verified dataset configuration & label totals
 ├── logs/             # Environment setup & toolchain verification logs
 ├── notebooks/        # End-to-end HPC pipeline notebooks (00–07)
-├── report/           # Final capstone report (PDF, DOCX, Markdown)
+├── report/           # Final capstone report (PDF)
 ├── results/          # Validation, profiling, raw benchmarks, tables & charts
 ├── src/              # C11/OpenMP kernel, partition worker & chart generator
 ├── submission/       # Consolidated benchmark tables, plots & evidence manifest
