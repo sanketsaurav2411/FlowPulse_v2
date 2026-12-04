@@ -27,16 +27,16 @@ Full technical report: [PDF](report/FlowPulse_BigFlow-NIDS_Report.pdf)
 
 ## Pipeline & Notebooks
 
-| Stage | Notebook | Focus | Est. Runtime |
+| Stage | Notebook | Focus |
 | :---: | :--- | :--- | :---: |
-| `00` | [`00_environment_setup.ipynb`](notebooks/00_environment_setup.ipynb) | Hardware topology, GCC/OpenMP checks, STREAM Roofline | ~1 min |
-| `01` | [`01_dataset_validation.ipynb`](notebooks/01_dataset_validation.ipynb) | Archive SHA-256, 67-partition Parquet & CSV schema audit | ~5 sec |
-| `02` | [`02_baseline.ipynb`](notebooks/02_baseline.ipynb) | Streaming baseline & repeats (`CSV`, `Parquet_1T`, `Parquet`) | ~40 min |
-| `03` | [`03_profiling.ipynb`](notebooks/03_profiling.ipynb) | 4-stage decomposition, `cProfile` & Roofline placement | ~18 min |
-| `04` | [`04_vectorisation.ipynb`](notebooks/04_vectorisation.ipynb) | NumPy vs. fused Numba `@njit` vs. PyArrow compute | ~8 min |
-| `05` | [`05_parallel_processing.ipynb`](notebooks/05_parallel_processing.ipynb) | C aliasing fix, OpenMP scaling, Karp-Flatt & USL | ~3 min |
-| `06` | [`06_io_benchmarks.ipynb`](notebooks/06_io_benchmarks.ipynb) | Column projection, Drive vs. SSD & `ProcessPoolExecutor` | ~6 min |
-| `07` | [`07_final_analysis.ipynb`](notebooks/07_final_analysis.ipynb) | Correctness/repeatability gates, manifest & publication charts | < 30 sec |
+| `00` | [`00_environment_setup.ipynb`](notebooks/00_environment_setup.ipynb) | Hardware topology, GCC/OpenMP checks, STREAM Roofline |
+| `01` | [`01_dataset_validation.ipynb`](notebooks/01_dataset_validation.ipynb) | Archive SHA-256, 67-partition Parquet & CSV schema audit |
+| `02` | [`02_baseline.ipynb`](notebooks/02_baseline.ipynb) | Streaming baseline & repeats (`CSV`, `Parquet_1T`, `Parquet`) |
+| `03` | [`03_profiling.ipynb`](notebooks/03_profiling.ipynb) | 4-stage decomposition, `cProfile` & Roofline placement |
+| `04` | [`04_vectorisation.ipynb`](notebooks/04_vectorisation.ipynb) | NumPy vs. fused Numba `@njit` vs. PyArrow compute |
+| `05` | [`05_parallel_processing.ipynb`](notebooks/05_parallel_processing.ipynb) | C aliasing fix, OpenMP scaling, Karp-Flatt & USL |
+| `06` | [`06_io_benchmarks.ipynb`](notebooks/06_io_benchmarks.ipynb) | Column projection, Drive vs. SSD & `ProcessPoolExecutor` |
+| `07` | [`07_final_analysis.ipynb`](notebooks/07_final_analysis.ipynb) | Correctness/repeatability gates, manifest & publication charts |
 
 ---
 
