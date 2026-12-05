@@ -77,7 +77,7 @@ FlowPulse_v2/
 
 ## Demonstration Dashboard
 
-An optional interactive web dashboard built for visual exploration of these benchmark results is maintained separately at [`sanketsaurav2411/FlowPulse_dashboard_v2`](https://github.com/sanketsaurav2411/FlowPulse_dashboard_v2).
+An interactive web dashboard built for visual exploration of these benchmark results is maintained separately at [`sanketsaurav2411/FlowPulse_dashboard_v2`](https://github.com/sanketsaurav2411/FlowPulse_dashboard_v2).
 
 [![FlowPulse Companion Dashboard](resources/BigFlow-NIDS_01_Project_Brief.png)](https://github.com/sanketsaurav2411/FlowPulse_dashboard_v2)
 
