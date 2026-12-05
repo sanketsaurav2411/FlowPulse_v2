@@ -21,8 +21,8 @@
 
 ## Capstone Report & Presentation
 
-- Full technical report: [Report PDF](report/FlowPulse_BigFlow-NIDS_Report_v2.pdf)
-- Capstone presentation: [Presentation PDF](report/FlowPulse_HPC_Capstone_Presentation_v2.pdf)
+- PROJECT REPORT: [Report PDF](report/FlowPulse_BigFlow-NIDS_Report_v2.pdf)
+- PRESENTATION: [Presentation PDF](report/FlowPulse_HPC_Capstone_Presentation_v2.pdf)
 
 ---
 
