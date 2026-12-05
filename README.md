@@ -19,9 +19,10 @@
 
 ---
 
-## Capstone Report
+## Capstone Report & Presentation
 
-Full technical report: [PDF](report/FlowPulse_BigFlow-NIDS_Report.pdf)
+- Full technical report: [Report PDF](report/FlowPulse_BigFlow-NIDS_Report_v2.pdf)
+- Capstone presentation: [Presentation PDF](report/FlowPulse_HPC_Capstone_Presentation_v2.pdf)
 
 ---
 
@@ -47,7 +48,7 @@ FlowPulse_v2/
 ├── configs/          # Verified dataset configuration & label totals
 ├── logs/             # Environment setup & toolchain verification logs
 ├── notebooks/        # End-to-end HPC pipeline notebooks (00–07)
-├── report/           # Final capstone report (PDF)
+├── report/           # Final capstone report & presentation (PDF)
 ├── results/          # Validation, profiling, raw benchmarks, tables & charts
 ├── src/              # C11/OpenMP kernel, partition worker & chart generator
 ├── submission/       # Consolidated benchmark tables, plots & evidence manifest
