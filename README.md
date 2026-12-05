@@ -28,7 +28,7 @@ Full technical report: [PDF](report/FlowPulse_BigFlow-NIDS_Report.pdf)
 ## Pipeline & Notebooks
 
 | Stage | Notebook | Focus |
-| :---: | :--- | :--- | :---: |
+| :---: | :--- | :--- |
 | `00` | [`00_environment_setup.ipynb`](notebooks/00_environment_setup.ipynb) | Hardware topology, GCC/OpenMP checks, STREAM Roofline |
 | `01` | [`01_dataset_validation.ipynb`](notebooks/01_dataset_validation.ipynb) | Archive SHA-256, 67-partition Parquet & CSV schema audit |
 | `02` | [`02_baseline.ipynb`](notebooks/02_baseline.ipynb) | Streaming baseline & repeats (`CSV`, `Parquet_1T`, `Parquet`) |
